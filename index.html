@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Untuk Bian — Cerita LDR Kita</title>
+  <style>
+    :root{
+      --bg:#0f172a;
+      --card:#111827;
+      --soft:#1f2937;
+      --text:#e5e7eb;
+      --pink:#f472b6;
+      --accent:#60a5fa;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;background:radial-gradient(1200px 800px at 90% -10%, rgba(96,165,250,.15), transparent 60%), var(--bg);color:var(--text);}
+    a{color:var(--accent);text-decoration:none}
+    header{
+      position:relative;overflow:hidden;
+      padding:64px 20px 48px;
+      text-align:center;
+      background:linear-gradient(180deg, rgba(96,165,250,.15), rgba(15,23,42,0) 60%);
+    }
+    .title{font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:.5px;margin:0 0 6px}
+    .subtitle{opacity:.9;margin:0;font-size:clamp(14px,2.4vw,18px)}
+    .hearts{position:absolute;inset:0;pointer-events:none}
+    .heart{position:absolute;opacity:.5;animation:float 9s linear infinite}
+    .heart::before{
+      content:"❤";font-size:clamp(18px,3.5vw,26px);color:var(--pink);text-shadow:0 0 12px rgba(244,114,182,.5);
+    }
+    .heart:nth-child(1){left:8%; top:30%; animation-duration:10s}
+    .heart:nth-child(2){left:20%; top:10%}
+    .heart:nth-child(3){left:75%; top:20%; animation-duration:8s}
+    .heart:nth-child(4){left:85%; top:50%; animation-duration:12s}
+    @keyframes float{
+      0%{transform:translateY(0) scale(1)}
+      50%{transform:translateY(-18px) scale(1.05)}
+      100%{transform:translateY(0) scale(1)}
+    }
+    .container{max-width:980px;margin:0 auto;padding:0 16px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,0));
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:22px;
+      box-shadow:0 8px 30px rgba(0,0,0,.25);
+      padding:18px;
+    }
+    .grid{display:grid;gap:18px}
+    .grid-2{grid-template-columns:1fr}
+    @media(min-width:880px){.grid-2{grid-template-columns:1.2fr .8fr}}
+    .hero{
+      display:grid;gap:18px;grid-template-columns:1fr;
+    }
+    .hero img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid rgba(255,255,255,.1)}
+    .note{line-height:1.7;font-size:17px}
+    .note strong{color:var(--pink)}
+    .badge{
+      display:inline-flex;align-items:center;gap:8px;
+      background:rgba(96,165,250,.12);
+      border:1px solid rgba(96,165,250,.35);
+      padding:6px 12px;border-radius:999px;
+      font-size:14px;margin:8px 0 14px;
+    }
+    .media video{
+      width:100%;border-radius:18px;border:1px solid rgba(255,255,255,.1);outline:none;
+    }
+    .gallery{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    .gallery img{width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.08)}
+    footer{opacity:.8;text-align:center;padding:26px}
+    .btn{
+      display:inline-block;margin-top:14px;padding:10px 16px;border-radius:12px;
+      border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);
+      transition:.25s transform;
+    }
+    .btn:hover{transform:translateY(-2px)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hearts">
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+      <div class="heart"></div>
+    </div>
+    <h1 class="title">Untuk Bian, dari aku yang selalu rindu</h1>
+    <p class="subtitle">Walau jarak memisahkan, hati kita selalu bersebelahan.</p>
+  </header>
+
+  <main class="container">
+    <section class="grid grid-2">
+      <div class="card hero">
+        <div class="badge">🌙 Malam-malam rindu &nbsp;•&nbsp; ☀️ Pagi-pagi semangat</div>
+        <p class="note">
+          Hai <strong>Bian</strong> — tiap hari aku bersyukur dipertemukan denganmu.
+          Kita mungkin LDR, tapi <strong>percaya</strong> ya, rinduku selalu menyeberang jarak,
+          memelukmu diam-diam lewat doa. Aku janji, kita akan menukar semua rindu ini
+          dengan hari-hari yang lebih dekat, lebih hangat, dan lebih bahagia.
+        </p>
+        <a class="btn" href="#video">Putar video kenangan 🎬</a>
+      </div>
+      <div class="card media">
+        <img src="assets/foto-bian-1.jpg" alt="Foto Bian yang manis" />
+      </div>
+    </section>
+
+    <section id="video" style="margin-top:22px" class="card media">
+      <video controls preload="metadata" poster="assets/foto-bian-2.jpg">
+        <source src="assets/video-bian.mp4" type="video/mp4" />
+        Browser kamu tidak mendukung video. Silakan unduh videonya.
+      </video>
+      <p class="note" style="margin:10px 6px 0">
+        Saat rindu datang, aku putar video ini. Senyummu cukup buat semua lelah terasa ringan. Terima kasih sudah jadi rumah paling nyaman, <strong>Bian</strong>.
+      </p>
+    </section>
+
+    <section style="margin-top:22px" class="card">
+      <h2 style="margin:6px 8px 12px">Galeri Mini</h2>
+      <div class="gallery">
+        <img src="assets/foto-bian-1.jpg" alt="Bian tersenyum" />
+        <img src="assets/foto-bian-2.jpg" alt="Kita berdua" />
+      </div>
+      <p class="note" style="margin:12px 6px 0">
+        Jarak hanyalah angka. <strong>Kita</strong> adalah alasan untuk terus bertahan. Aku sayang kamu, Bian — hari ini, besok, dan seterusnya. ❤️
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    Dibuat dengan cinta • 25 Aug 2025
+  </footer>
+</body>
+</html>
